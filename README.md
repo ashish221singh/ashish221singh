@@ -14,6 +14,8 @@ My work sits at the intersection of **design, AI, and engineering**. I like the 
 
 **📊 [Traze](https://yestraze.com)** — AI-native product intelligence for SaaS teams. Watches how people actually use a product and surfaces what's working, what's breaking, and what to build next. Designed and built the whole thing, in production — TypeScript monorepo, Next.js, Postgres, MCP. *(code available on request)*
 
+**📡 [Signal](https://github.com/ashish221singh/signal)** — an in-app feedback system (CSAT/CES) built end to end. Multi-tenant backend with event-keyed eligibility, OAuth device flow, config-as-code deploy, and an MCP server + CLI so agents can drive it. TypeScript, backend complete.
+
 ### Selected work
 
 | | |
