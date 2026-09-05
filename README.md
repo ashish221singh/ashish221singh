@@ -1,8 +1,8 @@
 # Hi, I'm Ashish 👋
 
-Product designer who ships. I take messy, real-world problems and turn them into products people actually use — owning the whole path from the problem, through the flows and UI, into working code that runs in production.
+Product builder who designs *and* ships. Not just a product designer — I take messy, real-world problems and own them end to end: understand how the business actually works, define a clear problem with measurable impact, then build a solution that genuinely solves it and runs in production.
 
-Most of my work sits at the intersection of **design, AI, and engineering**. I like the part where a vague business problem becomes a system that does real work for real users.
+My work sits at the intersection of **design, AI, and engineering**. I like the whole loop — turning a vague business problem into a scoped system, building it, putting it in front of real users, and owning the outcome.
 
 🔗 **Portfolio:** [ashish221singh.github.io](https://ashish221singh.github.io) · **LinkedIn:** [in/ashish221singh](https://www.linkedin.com/in/ashish221singh)
 
@@ -27,7 +27,13 @@ Most of my work sits at the intersection of **design, AI, and engineering**. I l
 
 ### How I work
 
-I prototype in code, question assumptions early, and stay close to the metrics — I care where users drop off, not just how a screen looks. Comfortable in the details with engineers, and biased toward getting things into people's hands.
+I run the full loop, not a slice of it:
+
+1. **Understand the real problem** — how the business actually operates, not just the stated requirement.
+2. **Define clear scope + measurable impact** — what success looks like and how I'll know it worked (conversion, drop-off, time-to-value), before building anything.
+3. **Build the solution end to end** — prototype in code, wire the backend, ship it, and own what happens after.
+
+I question assumptions early, get into the details with engineers, and stay close to the metrics — I care whether the thing actually solved the problem, not just how the screen looks.
 
 **Stack I reach for:** TypeScript · Next.js · React · Tailwind · Prisma · Postgres (Neon) · Clerk · agent platforms (Lyzr) · Figma.
 
