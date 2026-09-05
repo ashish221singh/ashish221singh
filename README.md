@@ -1,6 +1,6 @@
 # Hi, I'm Ashish 👋
 
-Product builder who designs *and* ships. Not just a product designer — I take messy, real-world problems and own them end to end: understand how the business actually works, define a clear problem with measurable impact, then build a solution that genuinely solves it and runs in production.
+Product builder who designs *and* ships. I take messy, real-world problems and own them end to end: understand how the business actually works, define a clear problem with measurable impact, then build a solution that genuinely solves it and runs in production.
 
 My work sits at the intersection of **design, AI, and engineering**. I like the whole loop — turning a vague business problem into a scoped system, building it, putting it in front of real users, and owning the outcome.
 
