@@ -4,7 +4,7 @@ Product builder who designs *and* ships. I take messy, real-world problems and o
 
 My work sits at the intersection of **design, AI, and engineering**. I like the whole loop — turning a vague business problem into a scoped system, building it, putting it in front of real users, and owning the outcome.
 
-🔗 **Portfolio:** [ashish221singh.github.io](https://ashish221singh.github.io) · **LinkedIn:** [in/ashish221singh](https://www.linkedin.com/in/ashish221singh)
+🔗 **Portfolio:** [ashish221singh.github.io](https://ashish221singh.github.io) · **LinkedIn:** [in/ashish-singh-925749107](https://www.linkedin.com/in/ashish-singh-925749107/)
 
 ---
 
@@ -39,4 +39,4 @@ I question assumptions early, get into the details with engineers, and stay clos
 
 **Stack I reach for:** TypeScript · Next.js · React · Tailwind · Prisma · Postgres (Neon) · Clerk · agent platforms (Lyzr) · Figma.
 
-<sub>📫 Reach me on <a href="https://www.linkedin.com/in/ashish221singh">LinkedIn</a> · Portfolio at <a href="https://ashish221singh.github.io">ashish221singh.github.io</a></sub>
+<sub>📫 Reach me on <a href="https://www.linkedin.com/in/ashish-singh-925749107/">LinkedIn</a> · Portfolio at <a href="https://ashish221singh.github.io">ashish221singh.github.io</a></sub>
